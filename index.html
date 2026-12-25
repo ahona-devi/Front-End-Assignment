@@ -1,0 +1,817 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Nexcent — Lessons and insights from 8 years</title>
+  <meta name="description" content="Manage your entire community in a single system. Membership management software providing full automation of membership renewals and payments.">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&display=swap" rel="stylesheet">
+  <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/css/bootstrap.min.css" rel="stylesheet" integrity="sha384-QWTKZyjpPEjISv5WaRU9OFeRpok6YctnYmDr5pNlyT2bRjXh0JMhjY6hW+ALEwIH" crossorigin="anonymous">
+  <link rel="stylesheet" href="css/styles.css">
+</head>
+<body data-bs-spy="scroll" data-bs-target="#primaryNav" data-bs-root-margin="-90px 0px -55%" data-bs-smooth-scroll="true" tabindex="0">
+  <a class="visually-hidden-focusable skip-link" href="#main-content">Skip to main content</a>
+
+  <!-- Header / Bootstrap Navbar + Offcanvas Drawer -->
+  <header class="site-header sticky-top bg-white border-bottom border-light-subtle">
+    <nav class="navbar navbar-expand-lg py-0" aria-label="Primary Navigation">
+      <div class="container header-inner">
+        <a href="#home" class="navbar-brand d-inline-flex align-items-center gap-2 me-0" aria-label="Nexcent Home">
+          <svg class="brand-mark" width="35" height="24" viewBox="0 0 35 24" fill="none" aria-hidden="true">
+            <path d="M18.9 10.6L13.4 20.1L7.9 10.6H18.9Z" fill="#4CAF4F"/>
+            <path d="M24.4 1.1L18.9 10.6L13.4 1.1H24.4Z" fill="#237D31"/>
+            <path d="M13.4 1.1L7.9 10.6L2.4 1.1H13.4Z" fill="#66BB69"/>
+            <path d="M24.4 20.1L29.9 10.6L35 19.4L29.5 23.2H22.6L24.4 20.1Z" fill="#4CAF4F"/>
+            <path d="M18.9 10.6L24.4 1.1L29.9 10.6H18.9Z" fill="#4CAF4F"/>
+            <path d="M2.4 20.1L7.9 10.6L13.4 20.1H2.4Z" fill="#237D31"/>
+          </svg>
+          <span class="brand-wordmark">Nexcent</span>
+        </a>
+
+        <button
+          class="navbar-toggler"
+          type="button"
+          data-bs-toggle="offcanvas"
+          data-bs-target="#primaryOffcanvas"
+          aria-controls="primaryOffcanvas"
+          aria-label="Toggle navigation menu"
+        >
+          <span class="navbar-toggler-icon"></span>
+        </button>
+
+        <div class="offcanvas-lg offcanvas-end" tabindex="-1" id="primaryOffcanvas" aria-labelledby="primaryOffcanvasLabel">
+          <div class="offcanvas-header border-bottom">
+            <span class="offcanvas-title fw-bold fs-5 text-dark" id="primaryOffcanvasLabel">Nexcent</span>
+            <button type="button" class="btn-close" data-bs-dismiss="offcanvas" data-bs-target="#primaryOffcanvas" aria-label="Close"></button>
+          </div>
+          <div class="offcanvas-body align-items-lg-center justify-content-lg-end gap-lg-4">
+            <ul class="navbar-nav gap-lg-4 mb-3 mb-lg-0" id="primaryNav">
+              <li class="nav-item">
+                <a class="nav-link active" href="#home">Home</a>
+              </li>
+              <li class="nav-item">
+                <a class="nav-link" href="#features">Features</a>
+              </li>
+              <li class="nav-item">
+                <a class="nav-link" href="#community">Community</a>
+              </li>
+              <li class="nav-item">
+                <a class="nav-link" href="#blog">Blog</a>
+              </li>
+              <li class="nav-item">
+                <a class="nav-link" href="#pricing">Pricing</a>
+              </li>
+            </ul>
+            <button
+              type="button"
+              class="btn btn-nexcent btn-nexcent-nav d-inline-flex align-items-center justify-content-center gap-2"
+              data-bs-toggle="modal"
+              data-bs-target="#registerModal"
+            >
+              <span>Register Now</span>
+              <svg class="btn-arrow" width="16" height="16" viewBox="0 0 16 16" fill="none" aria-hidden="true">
+                <path d="M11.25 10.5L13.75 8M13.75 8L11.25 5.5M13.75 8H2.25" stroke="currentColor" stroke-width="1.3" stroke-linecap="round" stroke-linejoin="round"/>
+              </svg>
+            </button>
+          </div>
+        </div>
+      </div>
+    </nav>
+  </header>
+
+  <main id="main-content">
+    <!-- Hero Section (Bootstrap Carousel) -->
+    <section class="hero-section surface-silver" id="home" aria-label="Featured insights">
+      <div class="container">
+        <div id="heroCarousel" class="carousel slide" data-bs-ride="carousel" data-bs-interval="6500">
+          <div class="carousel-inner">
+            <!-- Slide 1 -->
+            <div class="carousel-item active">
+              <div class="row align-items-center gy-4 gx-lg-5 text-center text-lg-start hero-slide-row">
+                <div class="col-12 col-lg-7">
+                  <div class="hero-content mx-auto mx-lg-0">
+                    <h1 class="hero-title">
+                      Lessons and insights <span class="text-brand">from 8 years</span>
+                    </h1>
+                    <p class="hero-subtitle">
+                      Where to grow your business as a photographer: site or social media?
+                    </p>
+                    <button
+                      type="button"
+                      class="btn btn-nexcent btn-nexcent-lg"
+                      data-bs-toggle="modal"
+                      data-bs-target="#registerModal"
+                    >
+                      Register
+                    </button>
+                  </div>
+                </div>
+                <div class="col-12 col-lg-5 text-center text-lg-end">
+                  <img
+                    src="assets/illustrations/hero-illustration.svg"
+                    alt="Developer reviewing analytics and web architecture on monitor"
+                    class="img-fluid hero-visual-img mx-auto ms-lg-auto"
+                    width="391"
+                    height="407"
+                  >
+                </div>
+              </div>
+            </div>
+
+            <!-- Slide 2 -->
+            <div class="carousel-item">
+              <div class="row align-items-center gy-4 gx-lg-5 text-center text-lg-start hero-slide-row">
+                <div class="col-12 col-lg-7">
+                  <div class="hero-content mx-auto mx-lg-0">
+                    <h2 class="hero-title">
+                      Scale your agency <span class="text-brand">with automation</span>
+                    </h2>
+                    <p class="hero-subtitle">
+                      Streamline client onboarding, recurring renewals, and member communication in one workspace.
+                    </p>
+                    <a href="#features" class="btn btn-nexcent btn-nexcent-lg">Explore Features</a>
+                  </div>
+                </div>
+                <div class="col-12 col-lg-5 text-center text-lg-end">
+                  <img
+                    src="assets/illustrations/unlock-pixelgrade.svg"
+                    alt="Team collaborating around a streamlined onboarding experience"
+                    class="img-fluid hero-visual-img mx-auto ms-lg-auto"
+                    width="391"
+                    height="407"
+                  >
+                </div>
+              </div>
+            </div>
+
+            <!-- Slide 3 -->
+            <div class="carousel-item">
+              <div class="row align-items-center gy-4 gx-lg-5 text-center text-lg-start hero-slide-row">
+                <div class="col-12 col-lg-7">
+                  <div class="hero-content mx-auto mx-lg-0">
+                    <h2 class="hero-title">
+                      Build lasting trust <span class="text-brand">with members</span>
+                    </h2>
+                    <p class="hero-subtitle">
+                      Track engagement milestones, club renewals, and global events with real-time dashboards.
+                    </p>
+                    <a href="#blog" class="btn btn-nexcent btn-nexcent-lg">Read Stories</a>
+                  </div>
+                </div>
+                <div class="col-12 col-lg-5 text-center text-lg-end">
+                  <img
+                    src="assets/illustrations/unlock-footer.svg"
+                    alt="Member security and sign-up workflow illustration"
+                    class="img-fluid hero-visual-img mx-auto ms-lg-auto"
+                    width="391"
+                    height="407"
+                  >
+                </div>
+              </div>
+            </div>
+          </div>
+
+          <div class="carousel-indicators hero-indicators">
+            <button type="button" data-bs-target="#heroCarousel" data-bs-slide-to="0" class="active" aria-current="true" aria-label="Slide 1"></button>
+            <button type="button" data-bs-target="#heroCarousel" data-bs-slide-to="1" aria-label="Slide 2"></button>
+            <button type="button" data-bs-target="#heroCarousel" data-bs-slide-to="2" aria-label="Slide 3"></button>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- Our Clients Section -->
+    <section class="clients-section" aria-labelledby="clients-heading">
+      <div class="container">
+        <div class="text-center mb-3">
+          <h2 class="section-title" id="clients-heading">Our Clients</h2>
+          <p class="section-subtitle">We have been working with some Fortune 500+ clients</p>
+        </div>
+
+        <ul class="list-unstyled d-flex flex-wrap align-items-center justify-content-center justify-content-md-between gap-4 client-logos" aria-label="Featured client brands">
+          <li class="client-logo-item" title="Client Partner 1">
+            <svg width="48" height="48" viewBox="0 0 48 48" fill="none" aria-hidden="true">
+              <rect x="8" y="8" width="32" height="32" rx="7" stroke="#4D4D4D" stroke-width="2.5"/>
+              <path d="M16 24L24 16L32 24L24 32L16 24Z" fill="#4D4D4D"/>
+              <circle cx="24" cy="24" r="3" fill="#FFFFFF"/>
+            </svg>
+          </li>
+          <li class="client-logo-item" title="Client Partner 2">
+            <svg width="48" height="48" viewBox="0 0 48 48" fill="none" aria-hidden="true">
+              <path d="M12 20C12 13 18 10 24 14C30 18 36 15 36 8" stroke="#4D4D4D" stroke-width="3" stroke-linecap="round"/>
+              <path d="M12 28C12 21 18 18 24 22C30 26 36 23 36 16" stroke="#717171" stroke-width="3" stroke-linecap="round"/>
+              <circle cx="14" cy="34" r="3.5" fill="#4D4D4D"/>
+              <circle cx="34" cy="34" r="3.5" fill="#4D4D4D"/>
+            </svg>
+          </li>
+          <li class="client-logo-item" title="Client Partner 3">
+            <svg width="48" height="48" viewBox="0 0 48 48" fill="none" aria-hidden="true">
+              <circle cx="17" cy="24" r="8" stroke="#4D4D4D" stroke-width="3"/>
+              <circle cx="31" cy="24" r="8" stroke="#4D4D4D" stroke-width="3"/>
+              <rect x="21" y="21" width="6" height="6" rx="1.5" fill="#4D4D4D"/>
+            </svg>
+          </li>
+          <li class="client-logo-item" title="Logoipsum">
+            <svg width="118" height="34" viewBox="0 0 118 34" fill="none" aria-hidden="true">
+              <rect x="2" y="7" width="20" height="20" rx="5" fill="#4D4D4D"/>
+              <path d="M7 17H17M12 12V22" stroke="#FFFFFF" stroke-width="2.2" stroke-linecap="round"/>
+              <text x="29" y="22" fill="#4D4D4D" font-family="Inter, sans-serif" font-size="14" font-weight="700" letter-spacing="-0.02em">LOGOIPSUM</text>
+            </svg>
+          </li>
+          <li class="client-logo-item" title="Client Partner 5">
+            <svg width="48" height="48" viewBox="0 0 48 48" fill="none" aria-hidden="true">
+              <path d="M24 9L38 17V31L24 39L10 31V17L24 9Z" stroke="#4D4D4D" stroke-width="2.5" stroke-linejoin="round"/>
+              <path d="M24 9V24M24 24L38 17M24 24L10 17" stroke="#4D4D4D" stroke-width="2.2"/>
+            </svg>
+          </li>
+          <li class="client-logo-item" title="Client Partner 6">
+            <svg width="48" height="48" viewBox="0 0 48 48" fill="none" aria-hidden="true">
+              <circle cx="16" cy="18" r="5" fill="#4D4D4D"/>
+              <circle cx="32" cy="18" r="5" fill="#4D4D4D"/>
+              <circle cx="24" cy="31" r="5" fill="#4D4D4D"/>
+              <path d="M20 20L28 20M18 22L22 27M30 22L26 27" stroke="#4D4D4D" stroke-width="2.2"/>
+            </svg>
+          </li>
+          <li class="client-logo-item" title="Client Partner 7">
+            <svg width="48" height="48" viewBox="0 0 48 48" fill="none" aria-hidden="true">
+              <circle cx="17" cy="24" r="7.5" stroke="#4D4D4D" stroke-width="2.8"/>
+              <circle cx="31" cy="24" r="7.5" stroke="#4D4D4D" stroke-width="2.8"/>
+              <path d="M24 14V34" stroke="#4D4D4D" stroke-width="2.4" stroke-linecap="round"/>
+            </svg>
+          </li>
+        </ul>
+      </div>
+    </section>
+
+    <!-- Community Management Section -->
+    <section class="community-section" id="community" aria-labelledby="community-heading">
+      <div class="container">
+        <div class="section-header-narrow text-center mx-auto mb-4">
+          <h2 class="section-title" id="community-heading">
+            Manage your entire community in a single system
+          </h2>
+          <p class="section-subtitle">Who is Nexcent suitable for?</p>
+        </div>
+
+        <div class="row g-4 justify-content-center">
+          <!-- Card 1 -->
+          <div class="col-12 col-md-6 col-lg-4">
+            <article class="card community-card h-100 border-0 text-center">
+              <div class="card-body d-flex flex-column align-items-center p-0">
+                <div class="community-icon-wrap" aria-hidden="true">
+                  <span class="community-icon-bg"></span>
+                  <svg width="48" height="48" viewBox="0 0 48 48" fill="none">
+                    <path d="M17 21C19.7614 21 22 18.7614 22 16C22 13.2386 19.7614 11 17 11C14.2386 11 12 13.2386 12 16C12 18.7614 14.2386 21 17 21Z" stroke="#263238" stroke-width="2.2"/>
+                    <path d="M31 21C33.7614 21 36 18.7614 36 16C36 13.2386 33.7614 11 31 11C28.2386 11 26 13.2386 26 16C26 18.7614 28.2386 21 31 21Z" stroke="#263238" stroke-width="2.2"/>
+                    <path d="M24 25C26.7614 25 29 22.7614 29 20C29 17.2386 26.7614 15 24 15C21.2386 15 19 17.2386 19 20C19 22.7614 21.2386 25 24 25Z" fill="#FFFFFF" stroke="#263238" stroke-width="2.2"/>
+                    <path d="M9 32C9 27.8 12.6 25 17 25" stroke="#263238" stroke-width="2.2" stroke-linecap="round"/>
+                    <path d="M39 32C39 27.8 35.4 25 31 25" stroke="#263238" stroke-width="2.2" stroke-linecap="round"/>
+                    <path d="M15 36C15 30.8 19 28 24 28C29 28 33 30.8 33 36" stroke="#263238" stroke-width="2.2" stroke-linecap="round"/>
+                  </svg>
+                </div>
+                <h3 class="community-card-title">Membership Organisations</h3>
+                <p class="community-card-text">
+                  Our membership management software provides full automation of membership renewals and payments
+                </p>
+              </div>
+            </article>
+          </div>
+
+          <!-- Card 2 -->
+          <div class="col-12 col-md-6 col-lg-4">
+            <article class="card community-card h-100 border-0 text-center">
+              <div class="card-body d-flex flex-column align-items-center p-0">
+                <div class="community-icon-wrap" aria-hidden="true">
+                  <span class="community-icon-bg"></span>
+                  <svg width="48" height="48" viewBox="0 0 48 48" fill="none">
+                    <rect x="18" y="10" width="12" height="26" rx="2" fill="#FFFFFF" stroke="#263238" stroke-width="2.2"/>
+                    <path d="M10 36V19C10 17.8954 10.8954 17 12 17H18V36H10Z" stroke="#263238" stroke-width="2.2"/>
+                    <path d="M30 17H36C37.1046 17 38 17.8954 38 19V36H30V17Z" stroke="#263238" stroke-width="2.2"/>
+                    <path d="M22 16H26M22 21H26M22 26H26M24 36V31" stroke="#263238" stroke-width="2" stroke-linecap="round"/>
+                    <path d="M7 36H41" stroke="#263238" stroke-width="2.2" stroke-linecap="round"/>
+                  </svg>
+                </div>
+                <h3 class="community-card-title">National Associations</h3>
+                <p class="community-card-text">
+                  Our membership management software provides full automation of membership renewals and payments
+                </p>
+              </div>
+            </article>
+          </div>
+
+          <!-- Card 3 -->
+          <div class="col-12 col-md-6 col-lg-4">
+            <article class="card community-card h-100 border-0 text-center">
+              <div class="card-body d-flex flex-column align-items-center p-0">
+                <div class="community-icon-wrap" aria-hidden="true">
+                  <span class="community-icon-bg"></span>
+                  <svg width="48" height="48" viewBox="0 0 48 48" fill="none">
+                    <path d="M24 12C20.5 12 17.5 14.2 16.5 17.3L24 22L31.5 17.3C30.5 14.2 27.5 12 24 12Z" stroke="#263238" stroke-width="2.2" stroke-linejoin="round"/>
+                    <path d="M13.5 28.5C15.2 31.6 18.6 33.4 22 32.8L22.5 24L14.5 20.4C12.7 22.8 12.2 26 13.5 28.5Z" stroke="#263238" stroke-width="2.2" stroke-linejoin="round"/>
+                    <path d="M34.5 28.5C35.8 26 35.3 22.8 33.5 20.4L25.5 24L26 32.8C29.4 33.4 32.8 31.6 34.5 28.5Z" stroke="#263238" stroke-width="2.2" stroke-linejoin="round"/>
+                    <circle cx="24" cy="23.5" r="2.2" fill="#263238"/>
+                  </svg>
+                </div>
+                <h3 class="community-card-title">Clubs And Groups</h3>
+                <p class="community-card-text">
+                  Our membership management software provides full automation of membership renewals and payments
+                </p>
+              </div>
+            </article>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- Unlock Section 1 (Pixelgrade) -->
+    <section class="feature-split-section" id="features" aria-labelledby="pixelgrade-heading">
+      <div class="container">
+        <div class="row align-items-center gy-4 gx-lg-5 text-center text-lg-start">
+          <div class="col-12 col-lg-5 text-center">
+            <img
+              src="assets/illustrations/unlock-pixelgrade.svg"
+              alt="Two team members discussing mobile membership setup"
+              class="img-fluid split-visual-img mx-auto"
+              width="442"
+              height="433"
+            >
+          </div>
+          <div class="col-12 col-lg-7">
+            <div class="split-content mx-auto mx-lg-0">
+              <h2 class="section-title mb-3" id="pixelgrade-heading">
+                The unseen of spending three years at Pixelgrade
+              </h2>
+              <p class="split-text">
+                Over the last three years at Pixelgrade, we rebuilt our entire member experience from the ground up. By unifying automated billing, event registrations, and community updates in one streamlined workflow, teams save hours every week while delivering faster, more reliable onboarding for every member.
+              </p>
+              <a href="#pricing" class="btn btn-nexcent btn-nexcent-lg">Learn More</a>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- Achievements / Stats Section -->
+    <section class="achievements-section surface-silver" id="pricing" aria-labelledby="achievements-heading">
+      <div class="container">
+        <div class="row align-items-center gy-4 gx-lg-5">
+          <div class="col-12 col-lg-5 text-center text-lg-start">
+            <div class="achievements-intro mx-auto mx-lg-0">
+              <h2 class="section-title" id="achievements-heading">
+                Helping a local <span class="text-brand">business reinvent itself</span>
+              </h2>
+              <p class="achievements-subtitle">
+                We reached here with our hard work and dedication
+              </p>
+            </div>
+          </div>
+
+          <div class="col-12 col-lg-7">
+            <div class="row g-4">
+              <div class="col-12 col-sm-6">
+                <div class="d-flex align-items-center justify-content-center justify-content-sm-start gap-3 stat-item">
+                  <div class="stat-icon flex-shrink-0" aria-hidden="true">
+                    <svg width="48" height="48" viewBox="0 0 48 48" fill="none">
+                      <path d="M20 22C23.3137 22 26 19.3137 26 16C26 12.6863 23.3137 10 20 10C16.6863 10 14 12.6863 14 16C14 19.3137 16.6863 22 20 22Z" stroke="#4CAF4F" stroke-width="2.6"/>
+                      <path d="M10 36C10 30.4772 14.4772 26 20 26C25.5228 26 30 30.4772 30 36" stroke="#4CAF4F" stroke-width="2.6" stroke-linecap="round"/>
+                      <path d="M31 22C33.7614 22 36 19.7614 36 17C36 14.2386 33.7614 12 31 12" stroke="#4CAF4F" stroke-width="2.6" stroke-linecap="round"/>
+                      <path d="M33 26.5C36.6 27.4 39 30.8 39 35.5" stroke="#4CAF4F" stroke-width="2.6" stroke-linecap="round"/>
+                    </svg>
+                  </div>
+                  <div class="stat-meta">
+                    <div class="stat-value">2,245,341</div>
+                    <div class="stat-label">Members</div>
+                  </div>
+                </div>
+              </div>
+
+              <div class="col-12 col-sm-6">
+                <div class="d-flex align-items-center justify-content-center justify-content-sm-start gap-3 stat-item">
+                  <div class="stat-icon flex-shrink-0" aria-hidden="true">
+                    <svg width="48" height="48" viewBox="0 0 48 48" fill="none">
+                      <path d="M24 12C20.5 12 17.5 14.2 16.5 17.3L24 22L31.5 17.3C30.5 14.2 27.5 12 24 12Z" stroke="#4CAF4F" stroke-width="2.5" stroke-linejoin="round"/>
+                      <path d="M13.5 29.5C15.2 32.6 18.6 34.4 22 33.8L22.5 25L14.5 21.4C12.7 23.8 12.2 27 13.5 29.5Z" stroke="#4CAF4F" stroke-width="2.5" stroke-linejoin="round"/>
+                      <path d="M34.5 29.5C35.8 27 35.3 23.8 33.5 21.4L25.5 25L26 33.8C29.4 34.4 32.8 32.6 34.5 29.5Z" stroke="#4CAF4F" stroke-width="2.5" stroke-linejoin="round"/>
+                    </svg>
+                  </div>
+                  <div class="stat-meta">
+                    <div class="stat-value">46,328</div>
+                    <div class="stat-label">Clubs</div>
+                  </div>
+                </div>
+              </div>
+
+              <div class="col-12 col-sm-6">
+                <div class="d-flex align-items-center justify-content-center justify-content-sm-start gap-3 stat-item">
+                  <div class="stat-icon flex-shrink-0" aria-hidden="true">
+                    <svg width="48" height="48" viewBox="0 0 48 48" fill="none">
+                      <path d="M20 26V14.5C20 13.1193 21.1193 12 22.5 12C23.8807 12 25 13.1193 25 14.5V22.5L32.8 24.4C34.5 24.8 35.6 26.5 35.3 28.2L34 35.2C33.7 36.8 32.3 38 30.6 38H20.8C19.3 38 18 37.2 17.2 35.9L12.6 28.4C11.9 27.3 12.2 25.8 13.3 25C14.3 24.3 15.7 24.5 16.5 25.4L20 29" stroke="#4CAF4F" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round"/>
+                      <path d="M16 11L13 8M29 11L32 8M22.5 7V5" stroke="#4CAF4F" stroke-width="2.3" stroke-linecap="round"/>
+                    </svg>
+                  </div>
+                  <div class="stat-meta">
+                    <div class="stat-value">828,867</div>
+                    <div class="stat-label">Event Bookings</div>
+                  </div>
+                </div>
+              </div>
+
+              <div class="col-12 col-sm-6">
+                <div class="d-flex align-items-center justify-content-center justify-content-sm-start gap-3 stat-item">
+                  <div class="stat-icon flex-shrink-0" aria-hidden="true">
+                    <svg width="48" height="48" viewBox="0 0 48 48" fill="none">
+                      <rect x="9" y="13" width="30" height="22" rx="4" stroke="#4CAF4F" stroke-width="2.6"/>
+                      <path d="M9 20H39" stroke="#4CAF4F" stroke-width="2.6"/>
+                      <rect x="14" y="26" width="8" height="3.5" rx="1.5" fill="#4CAF4F"/>
+                      <circle cx="32" cy="27.8" r="2.2" fill="#4CAF4F"/>
+                    </svg>
+                  </div>
+                  <div class="stat-meta">
+                    <div class="stat-value">1,926,436</div>
+                    <div class="stat-label">Payments</div>
+                  </div>
+                </div>
+              </div>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- Unlock Section 2 (Site Footer Design) -->
+    <section class="feature-split-section" aria-labelledby="footer-guide-heading">
+      <div class="container">
+        <div class="row align-items-center gy-4 gx-lg-5 text-center text-lg-start">
+          <div class="col-12 col-lg-5 text-center">
+            <img
+              src="assets/illustrations/unlock-footer.svg"
+              alt="Designer configuring sign-up and footer controls on mobile screen"
+              class="img-fluid split-visual-img mx-auto"
+              width="442"
+              height="433"
+            >
+          </div>
+          <div class="col-12 col-lg-7">
+            <div class="split-content mx-auto mx-lg-0">
+              <h2 class="section-title mb-3" id="footer-guide-heading">
+                How to design your site footer like we did
+              </h2>
+              <p class="split-text">
+                A clear, well-structured website footer helps visitors navigate effortlessly and builds lasting trust. We organize essential company links, support resources, and newsletter sign-ups into balanced columns with strong contrast and accessible spacing, ensuring users can always find help or stay connected without clutter.
+              </p>
+              <a href="#blog" class="btn btn-nexcent btn-nexcent-lg">Learn More</a>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- Customer Testimonial Section -->
+    <section class="testimonial-section surface-silver" aria-labelledby="testimonial-author">
+      <div class="container">
+        <div class="row align-items-center gy-4 gx-lg-5">
+          <div class="col-12 col-lg-4 text-center text-lg-start">
+            <div class="testimonial-media mx-auto mx-lg-0">
+              <img
+                src="assets/images/tesla-emblem.jpg"
+                alt="Tesla emblem customer showcase"
+                width="326"
+                height="326"
+              >
+            </div>
+          </div>
+
+          <div class="col-12 col-lg-8">
+            <blockquote class="testimonial-quote mb-3">
+              Switching to Nexcent transformed how we manage clubs, events, and annual renewals across the country. Automated payment tracking and clear member dashboards eliminated hours of manual spreadsheet work for our volunteers, allowing our team to focus on growing dragon boat racing and supporting local clubs with faster communication.
+            </blockquote>
+            <div class="mb-4">
+              <h3 class="testimonial-name mb-1" id="testimonial-author">Tim Smith</h3>
+              <p class="testimonial-role mb-0">British Dragon Boat Racing Association</p>
+            </div>
+
+            <div class="d-flex flex-wrap align-items-center justify-content-between gap-3">
+              <ul class="list-unstyled d-flex flex-wrap align-items-center gap-4 mb-0 partner-logos" aria-label="Customer partner brands">
+                <li>
+                  <svg width="40" height="40" viewBox="0 0 48 48" fill="none" aria-hidden="true">
+                    <rect x="8" y="8" width="32" height="32" rx="7" stroke="#5B4FE9" stroke-width="2.5"/>
+                    <path d="M16 24L24 16L32 24L24 32L16 24Z" fill="#5B4FE9"/>
+                  </svg>
+                </li>
+                <li>
+                  <svg width="40" height="40" viewBox="0 0 48 48" fill="none" aria-hidden="true">
+                    <path d="M12 20C12 13 18 10 24 14C30 18 36 15 36 8" stroke="#4D4D4D" stroke-width="3" stroke-linecap="round"/>
+                    <path d="M12 28C12 21 18 18 24 22C30 26 36 23 36 16" stroke="#717171" stroke-width="3" stroke-linecap="round"/>
+                  </svg>
+                </li>
+                <li>
+                  <svg width="40" height="40" viewBox="0 0 48 48" fill="none" aria-hidden="true">
+                    <circle cx="17" cy="24" r="8" stroke="#4D4D4D" stroke-width="3"/>
+                    <circle cx="31" cy="24" r="8" stroke="#4D4D4D" stroke-width="3"/>
+                  </svg>
+                </li>
+                <li>
+                  <svg width="96" height="28" viewBox="0 0 118 34" fill="none" aria-hidden="true">
+                    <rect x="2" y="7" width="20" height="20" rx="5" fill="#4D4D4D"/>
+                    <path d="M7 17H17M12 12V22" stroke="#FFFFFF" stroke-width="2.2" stroke-linecap="round"/>
+                    <text x="29" y="22" fill="#4D4D4D" font-family="Inter, sans-serif" font-size="14" font-weight="700">LOGOIPSUM</text>
+                  </svg>
+                </li>
+                <li>
+                  <svg width="40" height="40" viewBox="0 0 48 48" fill="none" aria-hidden="true">
+                    <path d="M24 9L38 17V31L24 39L10 31V17L24 9Z" stroke="#4D4D4D" stroke-width="2.5" stroke-linejoin="round"/>
+                    <path d="M24 9V24M24 24L38 17M24 24L10 17" stroke="#4D4D4D" stroke-width="2.2"/>
+                  </svg>
+                </li>
+                <li>
+                  <svg width="40" height="40" viewBox="0 0 48 48" fill="none" aria-hidden="true">
+                    <circle cx="16" cy="18" r="5" fill="#4D4D4D"/>
+                    <circle cx="32" cy="18" r="5" fill="#4D4D4D"/>
+                    <circle cx="24" cy="31" r="5" fill="#4D4D4D"/>
+                  </svg>
+                </li>
+              </ul>
+
+              <a href="#blog" class="text-link">
+                <span>Meet all customers</span>
+                <svg width="20" height="20" viewBox="0 0 24 24" fill="none" aria-hidden="true">
+                  <path d="M16 16L19.2929 12.7071C19.6834 12.3166 19.6834 11.6834 19.2929 11.2929L16 8M19 12H5" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round"/>
+                </svg>
+              </a>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- Blog / Community Updates Section -->
+    <section class="blog-section" id="blog" aria-labelledby="blog-heading">
+      <div class="container">
+        <div class="section-header-blog text-center mx-auto mb-3">
+          <h2 class="section-title" id="blog-heading">Caring is the new marketing</h2>
+          <p class="section-subtitle">
+            The Nexcent blog is the best place to read about the latest membership insights, trends and more. See who's joining the community, read about how our community are increasing their membership income and lots more.
+          </p>
+        </div>
+
+        <div class="row g-4 justify-content-center mt-1">
+          <div class="col-12 col-md-6 col-lg-4">
+            <article class="blog-card d-flex flex-column align-items-center">
+              <div class="blog-image-wrap">
+                <img
+                  src="assets/images/blog-1.jpg"
+                  alt="Member working on a laptop from a cozy sofa"
+                  width="368"
+                  height="286"
+                  loading="lazy"
+                >
+              </div>
+              <div class="card border-0 blog-overlay-card text-center">
+                <h3 class="blog-card-title">
+                  Creating Streamlined Safeguarding Processes with OneRen
+                </h3>
+                <a
+                  href="#register"
+                  class="text-link justify-content-center"
+                  data-bs-toggle="modal"
+                  data-bs-target="#registerModal"
+                >
+                  <span>Read more</span>
+                  <svg width="20" height="20" viewBox="0 0 24 24" fill="none" aria-hidden="true">
+                    <path d="M16 16L19.2929 12.7071C19.6834 12.3166 19.6834 11.6834 19.2929 11.2929L16 8M19 12H5" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round"/>
+                  </svg>
+                </a>
+              </div>
+            </article>
+          </div>
+
+          <div class="col-12 col-md-6 col-lg-4">
+            <article class="blog-card d-flex flex-column align-items-center">
+              <div class="blog-image-wrap">
+                <img
+                  src="assets/images/blog-2.jpg"
+                  alt="Hands typing on a laptop beside a notebook and tea mug"
+                  width="368"
+                  height="286"
+                  loading="lazy"
+                >
+              </div>
+              <div class="card border-0 blog-overlay-card text-center">
+                <h3 class="blog-card-title">
+                  What are your safeguarding responsibilities and how can you manage them?
+                </h3>
+                <a
+                  href="#register"
+                  class="text-link justify-content-center"
+                  data-bs-toggle="modal"
+                  data-bs-target="#registerModal"
+                >
+                  <span>Read more</span>
+                  <svg width="20" height="20" viewBox="0 0 24 24" fill="none" aria-hidden="true">
+                    <path d="M16 16L19.2929 12.7071C19.6834 12.3166 19.6834 11.6834 19.2929 11.2929L16 8M19 12H5" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round"/>
+                  </svg>
+                </a>
+              </div>
+            </article>
+          </div>
+
+          <div class="col-12 col-md-6 col-lg-4">
+            <article class="blog-card d-flex flex-column align-items-center">
+              <div class="blog-image-wrap">
+                <img
+                  src="assets/images/blog-3.jpg"
+                  alt="Overhead desk workspace with laptop analytics, calculator, and coffee"
+                  width="368"
+                  height="286"
+                  loading="lazy"
+                >
+              </div>
+              <div class="card border-0 blog-overlay-card text-center">
+                <h3 class="blog-card-title">
+                  Revamping the Membership Model with Triathlon Australia
+                </h3>
+                <a
+                  href="#register"
+                  class="text-link justify-content-center"
+                  data-bs-toggle="modal"
+                  data-bs-target="#registerModal"
+                >
+                  <span>Read more</span>
+                  <svg width="20" height="20" viewBox="0 0 24 24" fill="none" aria-hidden="true">
+                    <path d="M16 16L19.2929 12.7071C19.6834 12.3166 19.6834 11.6834 19.2929 11.2929L16 8M19 12H5" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round"/>
+                  </svg>
+                </a>
+              </div>
+            </article>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- Pre-Footer CTA Section -->
+    <section class="cta-section surface-silver" id="register" aria-labelledby="cta-heading">
+      <div class="container text-center d-flex flex-column align-items-center">
+        <h2 class="cta-title" id="cta-heading">
+          Ready to simplify your community management?
+        </h2>
+        <button
+          type="button"
+          class="btn btn-nexcent btn-nexcent-lg d-inline-flex align-items-center gap-2"
+          data-bs-toggle="modal"
+          data-bs-target="#registerModal"
+        >
+          <span>Get a Demo</span>
+          <svg class="btn-arrow" width="16" height="16" viewBox="0 0 16 16" fill="none" aria-hidden="true">
+            <path d="M11.25 10.5L13.75 8M13.75 8L11.25 5.5M13.75 8H2.25" stroke="currentColor" stroke-width="1.3" stroke-linecap="round" stroke-linejoin="round"/>
+          </svg>
+        </button>
+      </div>
+    </section>
+  </main>
+
+  <!-- Footer -->
+  <footer class="site-footer">
+    <div class="container">
+      <div class="row gy-5 justify-content-between">
+        <div class="col-12 col-lg-4">
+          <a href="#home" class="d-inline-flex align-items-center gap-2 text-decoration-none" aria-label="Nexcent Home">
+            <svg class="brand-mark" width="44" height="30" viewBox="0 0 35 24" fill="none" aria-hidden="true">
+              <path d="M18.9 10.6L13.4 20.1L7.9 10.6H18.9Z" fill="#4CAF4F"/>
+              <path d="M24.4 1.1L18.9 10.6L13.4 1.1H24.4Z" fill="#237D31"/>
+              <path d="M13.4 1.1L7.9 10.6L2.4 1.1H13.4Z" fill="#66BB69"/>
+              <path d="M24.4 20.1L29.9 10.6L35 19.4L29.5 23.2H22.6L24.4 20.1Z" fill="#4CAF4F"/>
+              <path d="M18.9 10.6L24.4 1.1L29.9 10.6H18.9Z" fill="#4CAF4F"/>
+              <path d="M2.4 20.1L7.9 10.6L13.4 20.1H2.4Z" fill="#237D31"/>
+            </svg>
+            <span class="brand-wordmark brand-wordmark--light">Nexcent</span>
+          </a>
+
+          <div class="footer-copyright">
+            <p class="mb-2">Copyright &copy; 2020 Nexcent ltd.</p>
+            <p class="mb-0">All rights reserved</p>
+          </div>
+
+          <ul class="list-unstyled d-flex align-items-center gap-3 social-links mb-0" aria-label="Social media">
+            <li>
+              <a href="#instagram" class="social-link" aria-label="Instagram">
+                <svg width="16" height="16" viewBox="0 0 24 24" fill="none" aria-hidden="true">
+                  <rect x="3" y="3" width="18" height="18" rx="5" stroke="currentColor" stroke-width="1.8"/>
+                  <circle cx="12" cy="12" r="4" stroke="currentColor" stroke-width="1.8"/>
+                  <circle cx="17.5" cy="6.5" r="1.2" fill="currentColor"/>
+                </svg>
+              </a>
+            </li>
+            <li>
+              <a href="#dribbble" class="social-link" aria-label="Dribbble">
+                <svg width="16" height="16" viewBox="0 0 24 24" fill="none" aria-hidden="true">
+                  <circle cx="12" cy="12" r="9" stroke="currentColor" stroke-width="1.8"/>
+                  <path d="M3.6 9.5C8.5 9.5 13.5 11.2 17 16.5M8.5 4C11.8 8 13.8 13.5 14.5 20.2M20.4 10.5C15.8 10.2 10.6 12.2 6.8 17.5" stroke="currentColor" stroke-width="1.6"/>
+                </svg>
+              </a>
+            </li>
+            <li>
+              <a href="#twitter" class="social-link" aria-label="Twitter">
+                <svg width="16" height="16" viewBox="0 0 24 24" fill="none" aria-hidden="true">
+                  <path d="M21 6.6C20.3 6.9 19.6 7.1 18.8 7.2C19.6 6.7 20.2 6 20.5 5.1C19.7 5.5 18.9 5.9 18 6C17.3 5.2 16.3 4.8 15.2 4.8C13.1 4.8 11.4 6.5 11.4 8.6C11.4 8.9 11.4 9.2 11.5 9.5C8.3 9.3 5.5 7.8 3.6 5.5C3.3 6.1 3.1 6.7 3.1 7.4C3.1 8.7 3.8 9.9 4.8 10.6C4.2 10.6 3.6 10.4 3.1 10.1V10.2C3.1 12 4.4 13.6 6.2 13.9C5.9 14 5.5 14 5.2 14C5 14 4.7 14 4.5 13.9C5 15.4 6.4 16.5 8.1 16.6C6.8 17.6 5.2 18.2 3.4 18.2C3.1 18.2 2.8 18.2 2.5 18.1C4.2 19.2 6.2 19.8 8.3 19.8C15.2 19.8 19 14.1 19 9.1V8.6C19.8 8 20.5 7.4 21 6.6Z" fill="currentColor"/>
+                </svg>
+              </a>
+            </li>
+            <li>
+              <a href="#youtube" class="social-link" aria-label="YouTube">
+                <svg width="16" height="16" viewBox="0 0 24 24" fill="none" aria-hidden="true">
+                  <rect x="2.5" y="5.5" width="19" height="13" rx="4" stroke="currentColor" stroke-width="1.8"/>
+                  <path d="M10.5 9.5L15.5 12L10.5 14.5V9.5Z" fill="currentColor"/>
+                </svg>
+              </a>
+            </li>
+          </ul>
+        </div>
+
+        <div class="col-12 col-lg-7">
+          <div class="row gy-4">
+            <div class="col-6 col-sm-3 col-lg-4">
+              <h3 class="footer-heading">Company</h3>
+              <ul class="list-unstyled d-flex flex-column gap-2 mb-0">
+                <li><a href="#features" class="footer-link">About us</a></li>
+                <li><a href="#blog" class="footer-link">Blog</a></li>
+                <li><a href="#registerModal" class="footer-link" data-bs-toggle="modal" data-bs-target="#registerModal">Contact us</a></li>
+                <li><a href="#pricing" class="footer-link">Pricing</a></li>
+                <li><a href="#testimonial-author" class="footer-link">Testimonials</a></li>
+              </ul>
+            </div>
+
+            <div class="col-6 col-sm-3 col-lg-3">
+              <h3 class="footer-heading">Support</h3>
+              <ul class="list-unstyled d-flex flex-column gap-2 mb-0">
+                <li><a href="#help" class="footer-link">Help center</a></li>
+                <li><a href="#terms" class="footer-link">Terms of service</a></li>
+                <li><a href="#legal" class="footer-link">Legal</a></li>
+                <li><a href="#privacy" class="footer-link">Privacy policy</a></li>
+                <li><a href="#status" class="footer-link">Status</a></li>
+              </ul>
+            </div>
+
+            <div class="col-12 col-sm-6 col-lg-5">
+              <h3 class="footer-heading">Stay up to date</h3>
+              <form action="#newsletter-subscribed" class="newsletter-form">
+                <div class="position-relative d-flex align-items-center">
+                  <label for="newsletter-email" class="visually-hidden">Your email address</label>
+                  <input
+                    type="email"
+                    id="newsletter-email"
+                    name="email"
+                    class="form-control newsletter-input"
+                    placeholder="Your email address"
+                    autocomplete="email"
+                    required
+                  >
+                  <button type="submit" class="newsletter-submit" aria-label="Subscribe to newsletter">
+                    <svg width="18" height="18" viewBox="0 0 18 18" fill="none" aria-hidden="true">
+                      <path d="M16.5 1.5L8.25 9.75M16.5 1.5L11.25 16.5L8.25 9.75M16.5 1.5L1.5 6.75L8.25 9.75" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round"/>
+                    </svg>
+                  </button>
+                </div>
+              </form>
+            </div>
+          </div>
+        </div>
+      </div>
+    </div>
+  </footer>
+
+  <!-- Bootstrap Modal -->
+  <div class="modal fade" id="registerModal" tabindex="-1" aria-labelledby="registerModalLabel" aria-hidden="true">
+    <div class="modal-dialog modal-dialog-centered">
+      <div class="modal-content border-0 shadow-lg p-2">
+        <div class="modal-header border-0 pb-1">
+          <div>
+            <span class="modal-badge mb-2">Nexcent Platform</span>
+            <h2 class="modal-title h4 fw-semibold text-dark" id="registerModalLabel">Register Your Organization</h2>
+          </div>
+          <button type="button" class="btn-close align-self-start" data-bs-dismiss="modal" aria-label="Close"></button>
+        </div>
+        <div class="modal-body pt-2">
+          <p class="text-secondary small mb-3">
+            Start automating membership renewals, event bookings, and community payments in one unified system.
+          </p>
+          <form action="#submitted">
+            <div class="mb-3">
+              <label for="modal-name" class="form-label small fw-medium">Full Name</label>
+              <input type="text" class="form-control" id="modal-name" name="name" placeholder="Jane Doe" required>
+            </div>
+            <div class="mb-3">
+              <label for="modal-email" class="form-label small fw-medium">Work Email</label>
+              <input type="email" class="form-control" id="modal-email" name="email" placeholder="jane@organization.org" required>
+            </div>
+            <button type="submit" class="btn btn-nexcent w-100 py-2">Create Free Account</button>
+          </form>
+        </div>
+      </div>
+    </div>
+  </div>
+
+  <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/js/bootstrap.bundle.min.js" integrity="sha384-YvpcrYf0tY3lHB60NNkmXc5s9fDVZLESaAA55NDzOxhy9GkcIdslK1eN7N6jIeHz" crossorigin="anonymous"></script>
+</body>
+</html>

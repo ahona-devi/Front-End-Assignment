@@ -1,0 +1,121 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 391 407" fill="none" role="img" aria-label="Developer working on responsive web analytics and code">
+  <!-- Soft ambient backdrop -->
+  <ellipse cx="195" cy="366" rx="164" ry="18" fill="#E8F5E9"/>
+  <path d="M56 320C32 260 44 176 94 120C144 64 236 48 296 92C356 136 376 232 332 308C304 356 112 364 56 320Z" fill="#E8F5E9" fill-opacity="0.55"/>
+
+  <!-- Botanical leaves left -->
+  <path d="M62 356C56 320 42 292 26 276C48 282 64 304 70 336" fill="#A5D6A7"/>
+  <path d="M74 358C76 318 88 282 104 260C84 274 72 308 66 348" fill="#66BB69"/>
+  <path d="M68 358V296" stroke="#388E3B" stroke-width="2" stroke-linecap="round"/>
+
+  <!-- Botanical leaves right -->
+  <path d="M326 356C336 326 352 304 368 292C346 296 332 316 320 344" fill="#A5D6A7"/>
+  <path d="M318 358C314 330 302 308 288 296C306 306 318 326 324 352" fill="#81C784"/>
+
+  <!-- Isometric / elevated back code window -->
+  <g transform="translate(36 52)">
+    <rect x="12" y="16" width="218" height="162" rx="10" fill="#CFD8DC"/>
+    <rect x="0" y="0" width="218" height="162" rx="10" fill="#FFFFFF" stroke="#B0BEC5" stroke-width="1.5"/>
+    <rect x="0" y="0" width="218" height="24" rx="10" fill="#263238"/>
+    <rect x="0" y="14" width="218" height="10" fill="#263238"/>
+    <circle cx="16" cy="12" r="3.5" fill="#E53835"/>
+    <circle cx="28" cy="12" r="3.5" fill="#FBC02D"/>
+    <circle cx="40" cy="12" r="3.5" fill="#4CAF4F"/>
+
+    <!-- Code lines -->
+    <rect x="18" y="40" width="54" height="7" rx="3.5" fill="#4CAF4F"/>
+    <rect x="78" y="40" width="84" height="7" rx="3.5" fill="#CFD8DC"/>
+    <rect x="30" y="56" width="96" height="7" rx="3.5" fill="#81C784"/>
+    <rect x="132" y="56" width="50" height="7" rx="3.5" fill="#E0E0E0"/>
+    <rect x="30" y="72" width="68" height="7" rx="3.5" fill="#CFD8DC"/>
+    <rect x="104" y="72" width="72" height="7" rx="3.5" fill="#A5D6A7"/>
+    <rect x="18" y="88" width="44" height="7" rx="3.5" fill="#4CAF4F"/>
+    <rect x="68" y="88" width="92" height="7" rx="3.5" fill="#CFD8DC"/>
+    <rect x="30" y="104" width="110" height="7" rx="3.5" fill="#E0E0E0"/>
+    <rect x="18" y="122" width="74" height="20" rx="5" fill="#E8F5E9"/>
+    <rect x="28" y="129" width="54" height="6" rx="3" fill="#4CAF4F"/>
+  </g>
+
+  <!-- Main Monitor / Desktop Screen -->
+  <g transform="translate(86 118)">
+    <!-- Stand -->
+    <path d="M84 186H122L130 226H76L84 186Z" fill="#B0BEC5"/>
+    <rect x="58" y="224" width="90" height="8" rx="4" fill="#455A64"/>
+
+    <!-- Monitor bezel -->
+    <rect x="0" y="0" width="206" height="186" rx="12" fill="#263238"/>
+    <rect x="8" y="8" width="190" height="154" rx="6" fill="#FFFFFF"/>
+
+    <!-- Screen Dashboard UI -->
+    <rect x="18" y="18" width="54" height="134" rx="4" fill="#F5F7FA"/>
+    <circle cx="32" cy="32" r="6" fill="#4CAF4F"/>
+    <rect x="42" y="29" width="22" height="6" rx="3" fill="#4D4D4D"/>
+    <rect x="26" y="48" width="38" height="6" rx="3" fill="#4CAF4F"/>
+    <rect x="26" y="62" width="32" height="6" rx="3" fill="#CFD8DC"/>
+    <rect x="26" y="76" width="36" height="6" rx="3" fill="#CFD8DC"/>
+    <rect x="26" y="90" width="28" height="6" rx="3" fill="#CFD8DC"/>
+
+    <!-- Chart area -->
+    <rect x="80" y="18" width="108" height="66" rx="6" fill="#E8F5E9"/>
+    <rect x="92" y="54" width="12" height="22" rx="3" fill="#A5D6A7"/>
+    <rect x="110" y="42" width="12" height="34" rx="3" fill="#66BB69"/>
+    <rect x="128" y="34" width="12" height="42" rx="3" fill="#4CAF4F"/>
+    <rect x="146" y="46" width="12" height="30" rx="3" fill="#81C784"/>
+    <rect x="164" y="28" width="12" height="48" rx="3" fill="#388E3B"/>
+
+    <!-- Lower stats cards -->
+    <rect x="80" y="94" width="50" height="58" rx="6" fill="#F5F7FA"/>
+    <circle cx="105" cy="115" r="11" fill="#4CAF4F" fill-opacity="0.2"/>
+    <path d="M100 115L104 119L111 111" stroke="#4CAF4F" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round"/>
+    <rect x="90" y="134" width="30" height="5" rx="2.5" fill="#4D4D4D"/>
+
+    <rect x="138" y="94" width="50" height="58" rx="6" fill="#F5F7FA"/>
+    <rect x="148" y="106" width="30" height="6" rx="3" fill="#4CAF4F"/>
+    <rect x="148" y="118" width="24" height="5" rx="2.5" fill="#CFD8DC"/>
+    <rect x="148" y="129" width="28" height="5" rx="2.5" fill="#CFD8DC"/>
+  </g>
+
+  <!-- Floating code bracket badge -->
+  <g transform="translate(274 70)">
+    <rect x="0" y="0" width="62" height="46" rx="8" fill="#4CAF4F"/>
+    <path d="M22 16L14 23L22 30" stroke="#FFFFFF" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round"/>
+    <path d="M40 16L48 23L40 30" stroke="#FFFFFF" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round"/>
+    <path d="M34 14L28 32" stroke="#FFFFFF" stroke-width="2.5" stroke-linecap="round"/>
+  </g>
+
+  <!-- Floating gear -->
+  <g transform="translate(52 246)">
+    <circle cx="18" cy="18" r="14" fill="#FFFFFF" stroke="#CFD8DC" stroke-width="2"/>
+    <circle cx="18" cy="18" r="6" fill="#4CAF4F"/>
+  </g>
+
+  <!-- Standing Developer Figure (Right) -->
+  <g transform="translate(244 148)">
+    <!-- Left leg -->
+    <path d="M44 128L34 206H46L58 134Z" fill="#263238"/>
+    <!-- Right leg -->
+    <path d="M62 128L76 206H88L76 128Z" fill="#37474F"/>
+    <!-- Shoes -->
+    <path d="M32 206H48C50 206 52 212 48 213H28C26 213 28 206 32 206Z" fill="#263238"/>
+    <path d="M74 206H90C93 206 95 212 90 213H72C70 213 70 206 74 206Z" fill="#263238"/>
+
+    <!-- Torso / White Jacket over Green Tee -->
+    <path d="M36 62C36 52 44 46 58 46C72 46 80 54 82 66L78 130H40L36 62Z" fill="#4CAF4F"/>
+    <path d="M36 62C34 54 40 46 48 46L52 130H38L36 62Z" fill="#FFFFFF" stroke="#CFD8DC" stroke-width="1"/>
+    <path d="M66 46C76 46 82 54 82 66L78 130H64L66 46Z" fill="#FFFFFF" stroke="#CFD8DC" stroke-width="1"/>
+
+    <!-- Arms holding tablet/laptop -->
+    <path d="M42 64L16 86L34 102" stroke="#FFFFFF" stroke-width="11" stroke-linecap="round" stroke-linejoin="round"/>
+    <path d="M42 64L16 86L34 102" stroke="#CFD8DC" stroke-width="1" stroke-linecap="round" stroke-linejoin="round"/>
+    <path d="M74 68L56 96" stroke="#FFFFFF" stroke-width="11" stroke-linecap="round"/>
+
+    <!-- Tablet -->
+    <rect x="6" y="84" width="46" height="32" rx="4" transform="rotate(-12 6 84)" fill="#263238"/>
+    <rect x="10" y="88" width="38" height="24" rx="2" transform="rotate(-12 6 84)" fill="#81C784"/>
+
+    <!-- Head & Hair -->
+    <circle cx="58" cy="26" r="15" fill="#F2C6A0"/>
+    <path d="M43 24C43 13 52 8 62 10C71 12 75 18 73 26C69 20 62 18 54 20C48 21 45 24 43 24Z" fill="#263238"/>
+    <rect x="54" y="38" width="8" height="10" rx="4" fill="#F2C6A0"/>
+  </g>
+</svg>

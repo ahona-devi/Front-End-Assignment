@@ -1,0 +1,91 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 442 433" fill="none" role="img" aria-label="Team collaborating around a mobile account onboarding interface">
+  <!-- Ambient shape & floor line -->
+  <path d="M52 308C30 220 72 102 178 72C284 42 384 114 394 218C404 316 322 362 214 362C116 362 66 346 52 308Z" fill="#F5F7FA"/>
+  <ellipse cx="221" cy="366" rx="172" ry="14" fill="#E8F5E9"/>
+
+  <!-- Background Foliage -->
+  <path d="M84 358C76 320 62 290 42 270C64 278 82 302 90 340" fill="#A5D6A7"/>
+  <path d="M96 358C98 312 114 274 134 252C112 268 96 306 90 348" fill="#66BB69"/>
+  <path d="M358 358C366 318 380 288 398 272C378 278 362 304 352 344" fill="#A5D6A7"/>
+
+  <!-- Center Mobile Frame -->
+  <g transform="translate(154 64)">
+    <rect x="8" y="8" width="144" height="278" rx="18" fill="#CFD8DC"/>
+    <rect x="0" y="0" width="144" height="278" rx="18" fill="#FFFFFF" stroke="#263238" stroke-width="2.5"/>
+    <rect x="52" y="10" width="40" height="5" rx="2.5" fill="#CFD8DC"/>
+
+    <!-- Profile avatar inside phone -->
+    <circle cx="72" cy="56" r="24" fill="#E8F5E9"/>
+    <circle cx="72" cy="50" r="9" fill="#4CAF4F"/>
+    <path d="M54 72C57 63 64 60 72 60C80 60 87 63 90 72" fill="#4CAF4F"/>
+
+    <!-- Form inputs -->
+    <rect x="20" y="96" width="46" height="6" rx="3" fill="#4D4D4D"/>
+    <rect x="20" y="108" width="104" height="22" rx="4" fill="#F5F7FA" stroke="#CFD8DC" stroke-width="1"/>
+    <rect x="28" y="116" width="60" height="6" rx="3" fill="#89939E"/>
+
+    <rect x="20" y="142" width="54" height="6" rx="3" fill="#4D4D4D"/>
+    <rect x="20" y="154" width="104" height="22" rx="4" fill="#F5F7FA" stroke="#CFD8DC" stroke-width="1"/>
+    <circle cx="32" cy="165" r="2.5" fill="#4CAF4F"/>
+    <circle cx="42" cy="165" r="2.5" fill="#4CAF4F"/>
+    <circle cx="52" cy="165" r="2.5" fill="#4CAF4F"/>
+    <circle cx="62" cy="165" r="2.5" fill="#4CAF4F"/>
+    <circle cx="72" cy="165" r="2.5" fill="#4CAF4F"/>
+
+    <!-- Sign in CTA button inside phone -->
+    <rect x="24" y="196" width="96" height="28" rx="6" fill="#4CAF4F"/>
+    <rect x="50" y="207" width="44" height="6" rx="3" fill="#FFFFFF"/>
+
+    <!-- Bottom indicator -->
+    <rect x="34" y="242" width="76" height="6" rx="3" fill="#E0E0E0"/>
+  </g>
+
+  <!-- Floating Speech / Notification Bubble -->
+  <g transform="translate(82 92)">
+    <rect x="0" y="0" width="64" height="44" rx="8" fill="#FFFFFF" stroke="#CFD8DC" stroke-width="1.5"/>
+    <circle cx="16" cy="16" r="5" fill="#4CAF4F"/>
+    <rect x="26" y="13" width="28" height="6" rx="3" fill="#4D4D4D"/>
+    <rect x="11" y="27" width="42" height="5" rx="2.5" fill="#CFD8DC"/>
+  </g>
+
+  <!-- Left Female Character interacting with UI -->
+  <g transform="translate(74 166)">
+    <!-- Skirt / legs -->
+    <path d="M40 120L32 192H44L52 128Z" fill="#263238"/>
+    <path d="M56 120L66 192H78L68 120Z" fill="#37474F"/>
+    <path d="M28 192H45L43 199H26Z" fill="#263238"/>
+    <path d="M64 192H81L82 199H65Z" fill="#263238"/>
+
+    <!-- Green Top -->
+    <path d="M36 58C36 48 44 42 54 42C64 42 70 48 72 58L74 126H36L36 58Z" fill="#4CAF4F"/>
+    <!-- Reached arm -->
+    <path d="M64 56L104 42" stroke="#4CAF4F" stroke-width="10" stroke-linecap="round"/>
+    <circle cx="107" cy="41" r="5" fill="#F2C6A0"/>
+    <!-- Left arm -->
+    <path d="M40 58L28 96" stroke="#388E3B" stroke-width="9" stroke-linecap="round"/>
+
+    <!-- Head & Hair -->
+    <circle cx="53" cy="24" r="14" fill="#F2C6A0"/>
+    <path d="M39 24C39 12 49 6 60 10C67 13 69 20 67 28C63 22 56 20 48 22C42 23 40 26 39 24Z" fill="#263238"/>
+    <circle cx="40" cy="22" r="6" fill="#263238"/>
+  </g>
+
+  <!-- Right Male Character -->
+  <g transform="translate(292 154)">
+    <!-- Legs -->
+    <path d="M30 132L22 204H34L44 134Z" fill="#455A64"/>
+    <path d="M48 132L58 204H70L60 132Z" fill="#263238"/>
+    <path d="M18 204H35L34 211H16Z" fill="#263238"/>
+    <path d="M56 204H74L76 211H58Z" fill="#263238"/>
+
+    <!-- Sweater -->
+    <path d="M24 62C24 52 34 46 46 46C58 46 66 54 66 64L62 134H28L24 62Z" fill="#263238"/>
+    <!-- Arm pointing to phone -->
+    <path d="M30 62L-14 78" stroke="#263238" stroke-width="10" stroke-linecap="round"/>
+    <circle cx="-16" cy="79" r="5" fill="#E8B796"/>
+
+    <!-- Head & Hair -->
+    <circle cx="46" cy="26" r="14" fill="#E8B796"/>
+    <path d="M33 22C33 12 42 7 52 9C59 11 62 17 60 24C56 18 48 17 41 19C36 20 34 22 33 22Z" fill="#263238"/>
+  </g>
+</svg>

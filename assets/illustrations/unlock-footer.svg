@@ -1,0 +1,93 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 442 433" fill="none" role="img" aria-label="User interacting with mobile security and footer sign-up experience">
+  <!-- Ambient shape & ground -->
+  <path d="M62 296C42 204 88 94 196 70C304 46 390 124 386 226C382 324 302 362 202 362C116 362 74 342 62 296Z" fill="#F5F7FA"/>
+  <ellipse cx="222" cy="368" rx="168" ry="14" fill="#E8F5E9"/>
+
+  <!-- Potted / Background Plants -->
+  <path d="M72 360C66 326 52 298 34 282C56 288 72 310 78 344" fill="#A5D6A7"/>
+  <path d="M342 360C350 320 364 288 386 270C362 276 346 306 336 348" fill="#81C784"/>
+  <path d="M328 360C324 330 314 306 300 292C318 304 328 326 334 352" fill="#66BB69"/>
+
+  <!-- Floating Gear Top Left -->
+  <g transform="translate(88 92)">
+    <circle cx="22" cy="22" r="18" fill="#FFFFFF" stroke="#CFD8DC" stroke-width="2"/>
+    <circle cx="22" cy="22" r="8" fill="#E8F5E9" stroke="#4CAF4F" stroke-width="2"/>
+  </g>
+
+  <!-- Floating Security Padlock Top Right -->
+  <g transform="translate(306 88)">
+    <rect x="0" y="0" width="54" height="54" rx="12" fill="#FFFFFF" stroke="#CFD8DC" stroke-width="1.5"/>
+    <path d="M18 24V20C18 15 22 11 27 11C32 11 36 15 36 20V24" stroke="#263238" stroke-width="2.5" stroke-linecap="round"/>
+    <rect x="14" y="23" width="26" height="20" rx="4" fill="#4CAF4F"/>
+    <circle cx="27" cy="33" r="3" fill="#FFFFFF"/>
+  </g>
+
+  <!-- Large Mobile Sign-Up Card -->
+  <g transform="translate(152 56)">
+    <rect x="10" y="10" width="152" height="292" rx="18" fill="#CFD8DC"/>
+    <rect x="0" y="0" width="152" height="292" rx="18" fill="#FFFFFF" stroke="#263238" stroke-width="2.5"/>
+    <rect x="56" y="10" width="40" height="5" rx="2.5" fill="#CFD8DC"/>
+
+    <!-- SIGN UP Pill Header -->
+    <rect x="24" y="30" width="104" height="26" rx="6" fill="#4CAF4F"/>
+    <text x="76" y="47" text-anchor="middle" fill="#FFFFFF" font-family="Inter, Arial, sans-serif" font-size="11" font-weight="700" letter-spacing="0.08em">SIGN UP</text>
+
+    <!-- User badge -->
+    <circle cx="76" cy="80" r="14" fill="#E8F5E9"/>
+    <circle cx="76" cy="76" r="5" fill="#4CAF4F"/>
+    <path d="M65 89C67 84 71 82 76 82C81 82 85 84 87 89" fill="#4CAF4F"/>
+
+    <!-- Field 1 -->
+    <rect x="20" y="108" width="40" height="5" rx="2.5" fill="#4D4D4D"/>
+    <rect x="20" y="118" width="112" height="22" rx="4" fill="#F5F7FA" stroke="#CFD8DC" stroke-width="1"/>
+    <rect x="28" y="126" width="66" height="5" rx="2.5" fill="#89939E"/>
+
+    <!-- Field 2 -->
+    <rect x="20" y="150" width="48" height="5" rx="2.5" fill="#4D4D4D"/>
+    <rect x="20" y="160" width="112" height="22" rx="4" fill="#F5F7FA" stroke="#CFD8DC" stroke-width="1"/>
+    <rect x="28" y="168" width="76" height="5" rx="2.5" fill="#89939E"/>
+
+    <!-- Field 3 -->
+    <rect x="20" y="192" width="54" height="5" rx="2.5" fill="#4D4D4D"/>
+    <rect x="20" y="202" width="112" height="22" rx="4" fill="#F5F7FA" stroke="#CFD8DC" stroke-width="1"/>
+    <circle cx="32" cy="213" r="2.5" fill="#4CAF4F"/>
+    <circle cx="42" cy="213" r="2.5" fill="#4CAF4F"/>
+    <circle cx="52" cy="213" r="2.5" fill="#4CAF4F"/>
+    <circle cx="62" cy="213" r="2.5" fill="#4CAF4F"/>
+
+    <!-- Bottom Sign up CTA -->
+    <rect x="28" y="242" width="96" height="28" rx="6" fill="#4CAF4F"/>
+    <rect x="52" y="253" width="48" height="6" rx="3" fill="#FFFFFF"/>
+  </g>
+
+  <!-- Standing Character on Left -->
+  <g transform="translate(80 162)">
+    <!-- Legs -->
+    <path d="M36 124L28 198H40L48 126Z" fill="#263238"/>
+    <path d="M52 124L64 198H76L64 124Z" fill="#37474F"/>
+    <path d="M24 198H41L40 205H22Z" fill="#263238"/>
+    <path d="M62 198H79L80 205H63Z" fill="#263238"/>
+
+    <!-- Emerald Sweater & Skirt -->
+    <path d="M30 88H68L72 130H28L30 88Z" fill="#263238"/>
+    <path d="M32 54C32 46 40 40 50 40C60 40 66 46 68 56L68 92H32L32 54Z" fill="#4CAF4F"/>
+
+    <!-- Arm reaching towards phone button -->
+    <path d="M62 56L96 84" stroke="#4CAF4F" stroke-width="10" stroke-linecap="round"/>
+    <circle cx="99" cy="87" r="5" fill="#F2C6A0"/>
+    <!-- Left arm -->
+    <path d="M36 56L22 86" stroke="#388E3B" stroke-width="9" stroke-linecap="round"/>
+
+    <!-- Head & Hair -->
+    <circle cx="49" cy="23" r="14" fill="#F2C6A0"/>
+    <path d="M35 23C35 12 44 6 55 9C62 12 65 19 63 28C59 21 51 19 43 21C38 22 36 24 35 23Z" fill="#263238"/>
+  </g>
+
+  <!-- Small speech bubble right -->
+  <g transform="translate(298 186)">
+    <rect x="0" y="0" width="52" height="34" rx="8" fill="#FFFFFF" stroke="#CFD8DC" stroke-width="1.5"/>
+    <circle cx="14" cy="17" r="3" fill="#4CAF4F"/>
+    <circle cx="26" cy="17" r="3" fill="#81C784"/>
+    <circle cx="38" cy="17" r="3" fill="#A5D6A7"/>
+  </g>
+</svg>

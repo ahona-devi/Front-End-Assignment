@@ -1,0 +1,697 @@
+/* ==========================================================================
+   Nexcent Design Tokens & Bootstrap 5 Theme Overrides
+   ========================================================================== */
+:root {
+  --color-black: #263238;
+  --color-d-grey: #4d4d4d;
+  --color-grey: #717171;
+  --color-l-grey: #89939e;
+  --color-grey-blue: #abbed1;
+  --color-silver: #f5f7fa;
+  --color-white: #ffffff;
+
+  --color-primary: #4caf4f;
+  --color-shade-1: #43a046;
+  --color-shade-2: #388e3b;
+  --color-tint-2: #81c784;
+  --color-tint-5: #e8f5e9;
+
+  --color-footer-input-bg: rgba(255, 255, 255, 0.2);
+  --color-footer-social-bg: rgba(255, 255, 255, 0.1);
+
+  --shadow-2: 0 2px 4px rgba(171, 190, 209, 0.6);
+  --shadow-4: 0 4px 8px rgba(171, 190, 209, 0.4);
+  --shadow-8: 0 8px 16px rgba(171, 190, 209, 0.4);
+  --shadow-16: 0 16px 32px rgba(171, 190, 209, 0.3);
+
+  --bs-body-font-family: "Inter", -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, sans-serif;
+  --bs-body-color: var(--color-grey);
+}
+
+html {
+  scroll-behavior: smooth;
+}
+
+body {
+  position: relative;
+  font-family: var(--bs-body-font-family);
+  color: var(--color-grey);
+  background-color: var(--color-white);
+  overflow-x: clip;
+  -webkit-font-smoothing: antialiased;
+}
+
+section[id] {
+  scroll-margin-top: 84px;
+}
+
+/* Match Figma 1440px frame -> 1152px content width + 24px gutters */
+@media (min-width: 1400px) {
+  .container {
+    max-width: 1176px; /* 1152px inner content + 2 * 12px Bootstrap container padding */
+  }
+}
+
+.surface-silver {
+  background-color: var(--color-silver);
+}
+
+.text-brand {
+  color: var(--color-primary);
+}
+
+.skip-link {
+  position: fixed;
+  top: 12px;
+  left: 12px;
+  z-index: 1080;
+  padding: 8px 14px;
+  background-color: var(--color-black);
+  color: var(--color-white);
+  border-radius: 4px;
+  text-decoration: none;
+}
+
+/* ==========================================================================
+   Buttons & Links
+   ========================================================================== */
+.btn-nexcent {
+  --bs-btn-bg: var(--color-primary);
+  --bs-btn-color: var(--color-white);
+  --bs-btn-border-color: var(--color-primary);
+  --bs-btn-hover-bg: var(--color-shade-1);
+  --bs-btn-hover-color: var(--color-white);
+  --bs-btn-hover-border-color: var(--color-shade-1);
+  --bs-btn-active-bg: var(--color-shade-2);
+  --bs-btn-active-color: var(--color-white);
+  --bs-btn-active-border-color: var(--color-shade-2);
+  border-radius: 4px;
+  font-size: 16px;
+  font-weight: 500;
+  line-height: 24px;
+  text-decoration: none;
+  transition: background-color 180ms ease, transform 180ms ease, box-shadow 180ms ease;
+}
+
+.btn-nexcent:hover {
+  transform: translateY(-1px);
+  box-shadow: var(--shadow-4);
+}
+
+.btn-nexcent:focus-visible {
+  outline: 2px solid var(--color-d-grey);
+  outline-offset: 2px;
+}
+
+.btn-nexcent-nav {
+  padding: 12px 24px;
+  font-size: 14px;
+  line-height: 20px;
+}
+
+.btn-nexcent-lg {
+  padding: 14px 32px;
+}
+
+.btn-arrow {
+  transition: transform 180ms ease;
+}
+
+.btn-nexcent:hover .btn-arrow,
+.text-link:hover svg {
+  transform: translateX(3px);
+}
+
+.text-link {
+  display: inline-flex;
+  align-items: center;
+  gap: 8px;
+  color: var(--color-primary);
+  font-size: 20px;
+  font-weight: 600;
+  line-height: 28px;
+  text-decoration: none;
+  transition: color 180ms ease;
+}
+
+.text-link svg {
+  transition: transform 180ms ease;
+}
+
+.text-link:hover {
+  color: var(--color-shade-2);
+}
+
+/* ==========================================================================
+   Typography Helpers
+   ========================================================================== */
+.section-header-narrow {
+  max-width: 542px;
+}
+
+.section-header-blog {
+  max-width: 628px;
+}
+
+.section-title {
+  font-size: 36px;
+  font-weight: 600;
+  line-height: 44px;
+  color: var(--color-d-grey);
+}
+
+.section-subtitle {
+  margin-top: 8px;
+  font-size: 16px;
+  line-height: 24px;
+  color: var(--color-grey);
+}
+
+/* ==========================================================================
+   Navbar & Offcanvas
+   ========================================================================== */
+.header-inner {
+  min-height: 84px;
+}
+
+.brand-wordmark {
+  font-size: 24px;
+  font-weight: 700;
+  line-height: 28px;
+  letter-spacing: -0.02em;
+  color: var(--color-black);
+}
+
+.brand-wordmark--light {
+  color: var(--color-white);
+  font-size: 28px;
+  line-height: 32px;
+}
+
+.navbar-nav {
+  --bs-nav-link-color: #18191f;
+  --bs-nav-link-hover-color: var(--color-primary);
+  --bs-navbar-active-color: var(--color-primary);
+}
+
+.navbar-nav .nav-link {
+  position: relative;
+  padding: 6px 0;
+  font-size: 16px;
+  font-weight: 400;
+  line-height: 24px;
+  color: #18191f;
+  transition: color 180ms ease;
+}
+
+.navbar-nav .nav-link:focus:not(.active):not(:hover) {
+  color: #18191f;
+}
+
+.navbar-nav .nav-link:hover,
+.navbar-nav .nav-link.active {
+  color: var(--color-primary);
+}
+
+.navbar-nav .nav-link.active {
+  font-weight: 500;
+}
+
+.navbar-toggler {
+  border-color: #e2e8f0;
+  padding: 6px 10px;
+}
+
+.navbar-toggler:focus {
+  box-shadow: 0 0 0 2px var(--color-primary);
+}
+
+/* ==========================================================================
+   Hero Carousel Section
+   ========================================================================== */
+.hero-section {
+  padding-top: 72px;
+  padding-bottom: 24px;
+}
+
+.hero-slide-row {
+  min-height: 432px;
+}
+
+.hero-content {
+  max-width: 657px;
+}
+
+.hero-title {
+  font-size: 64px;
+  font-weight: 600;
+  line-height: 76px;
+  color: var(--color-d-grey);
+}
+
+.hero-subtitle {
+  margin-top: 16px;
+  margin-bottom: 32px;
+  font-size: 16px;
+  line-height: 24px;
+  color: var(--color-grey);
+}
+
+.hero-visual-img {
+  width: 100%;
+  max-width: min(100%, 391px);
+  aspect-ratio: 391 / 407;
+  height: auto;
+  object-fit: contain;
+}
+
+.carousel-indicators.hero-indicators {
+  position: static;
+  margin: 44px 0 0;
+  gap: 8px;
+}
+
+.carousel-indicators.hero-indicators [data-bs-target] {
+  width: 10px;
+  height: 10px;
+  margin: 0;
+  border: 0;
+  border-radius: 50%;
+  background-color: var(--color-primary);
+  opacity: 0.3;
+  transition: opacity 180ms ease, transform 180ms ease;
+}
+
+.carousel-indicators.hero-indicators .active {
+  opacity: 1;
+  transform: scale(1.1);
+}
+
+/* ==========================================================================
+   Our Clients
+   ========================================================================== */
+.clients-section {
+  padding-block: 40px;
+}
+
+.client-logos {
+  margin-top: 28px;
+}
+
+.client-logo-item {
+  opacity: 0.88;
+  transition: opacity 180ms ease, transform 180ms ease;
+}
+
+.client-logo-item:hover {
+  opacity: 1;
+  transform: translateY(-2px);
+}
+
+/* ==========================================================================
+   Community Management Cards
+   ========================================================================== */
+.community-section {
+  padding-block: 40px;
+}
+
+.community-card {
+  padding: 28px 32px;
+  border-radius: 8px;
+  background-color: var(--color-white);
+  box-shadow: var(--shadow-2);
+  transition: transform 240ms ease, box-shadow 240ms ease;
+}
+
+.community-card:hover {
+  transform: translateY(-4px);
+  box-shadow: var(--shadow-8);
+}
+
+.community-icon-wrap {
+  position: relative;
+  display: grid;
+  place-items: center;
+  width: 65px;
+  height: 56px;
+  margin-bottom: 16px;
+}
+
+.community-icon-bg {
+  position: absolute;
+  right: 2px;
+  bottom: 0;
+  width: 50px;
+  height: 49px;
+  background-color: var(--color-tint-5);
+  border-radius: 18px 5px 10px 5px;
+  z-index: 0;
+}
+
+.community-icon-wrap svg {
+  position: relative;
+  z-index: 1;
+}
+
+.community-card-title {
+  max-width: 231px;
+  font-size: 28px;
+  font-weight: 700;
+  line-height: 36px;
+  color: var(--color-d-grey);
+}
+
+.community-card-text {
+  margin-top: 8px;
+  max-width: 251px;
+  font-size: 14px;
+  line-height: 20px;
+  color: var(--color-grey);
+}
+
+/* ==========================================================================
+   Split Feature Sections
+   ========================================================================== */
+.feature-split-section {
+  padding-block: 48px;
+}
+
+.split-visual-img {
+  width: 100%;
+  max-width: min(100%, 442px);
+  height: auto;
+}
+
+.split-content {
+  max-width: 601px;
+}
+
+.split-text {
+  margin-bottom: 32px;
+  font-size: 14px;
+  line-height: 20px;
+  color: var(--color-grey);
+}
+
+/* ==========================================================================
+   Achievements Section
+   ========================================================================== */
+.achievements-section {
+  padding-block: 64px;
+}
+
+.achievements-intro {
+  max-width: 408px;
+}
+
+.achievements-subtitle {
+  margin-top: 8px;
+  font-size: 16px;
+  line-height: 24px;
+  color: #18191f;
+}
+
+.stat-value {
+  font-size: 28px;
+  font-weight: 700;
+  line-height: 36px;
+  color: var(--color-d-grey);
+}
+
+.stat-label {
+  font-size: 16px;
+  line-height: 24px;
+  color: var(--color-grey);
+}
+
+/* ==========================================================================
+   Testimonial Section
+   ========================================================================== */
+.testimonial-section {
+  padding-block: 36px;
+}
+
+.testimonial-media {
+  width: 100%;
+  max-width: 326px;
+  aspect-ratio: 1 / 1;
+  border-radius: 8px;
+  overflow: hidden;
+  box-shadow: var(--shadow-8);
+}
+
+.testimonial-media img {
+  width: 100%;
+  height: 100%;
+  object-fit: cover;
+  object-position: center;
+}
+
+.testimonial-quote {
+  font-size: 16px;
+  font-weight: 500;
+  line-height: 24px;
+  color: var(--color-grey);
+}
+
+.testimonial-name {
+  font-size: 20px;
+  font-weight: 600;
+  line-height: 28px;
+  color: var(--color-primary);
+}
+
+.testimonial-role {
+  font-size: 16px;
+  line-height: 24px;
+  color: var(--color-l-grey);
+}
+
+/* ==========================================================================
+   Blog Cards Section
+   ========================================================================== */
+.blog-section {
+  padding-top: 48px;
+  padding-bottom: 88px;
+}
+
+.blog-image-wrap {
+  width: 100%;
+  aspect-ratio: 368 / 286;
+  border-radius: 8px;
+  overflow: hidden;
+}
+
+.blog-image-wrap img {
+  width: 100%;
+  height: 100%;
+  object-fit: cover;
+  transition: transform 320ms ease;
+}
+
+.blog-card:hover .blog-image-wrap img {
+  transform: scale(1.04);
+}
+
+.blog-overlay-card {
+  position: relative;
+  z-index: 2;
+  display: flex;
+  flex-direction: column;
+  justify-content: space-between;
+  width: calc(100% - 48px);
+  min-height: 176px;
+  margin-top: -96px;
+  padding: 16px;
+  border-radius: 8px;
+  background-color: var(--color-silver);
+  box-shadow: var(--shadow-8);
+  transition: transform 240ms ease, box-shadow 240ms ease;
+}
+
+.blog-card:hover .blog-overlay-card {
+  transform: translateY(-4px);
+  box-shadow: var(--shadow-16);
+}
+
+.blog-card-title {
+  font-size: 20px;
+  font-weight: 600;
+  line-height: 28px;
+  color: var(--color-grey);
+  margin-bottom: 16px;
+}
+
+/* ==========================================================================
+   Pre-Footer CTA & Footer
+   ========================================================================== */
+.cta-section {
+  padding-block: 36px;
+}
+
+.cta-title {
+  max-width: 887px;
+  margin-bottom: 32px;
+  font-size: 64px;
+  font-weight: 600;
+  line-height: 76px;
+  color: var(--color-black);
+}
+
+.site-footer {
+  padding-block: 64px;
+  background-color: var(--color-black);
+  color: var(--color-silver);
+}
+
+.footer-copyright {
+  margin-top: 36px;
+  font-size: 14px;
+  line-height: 20px;
+  color: var(--color-silver);
+}
+
+.social-links {
+  margin-top: 36px;
+}
+
+.social-link {
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  width: 32px;
+  height: 32px;
+  border-radius: 50%;
+  background-color: var(--color-footer-social-bg);
+  color: var(--color-white);
+  text-decoration: none;
+  transition: background-color 180ms ease, transform 180ms ease;
+}
+
+.social-link:hover {
+  background-color: var(--color-primary);
+  color: var(--color-white);
+  transform: translateY(-2px);
+}
+
+.footer-heading {
+  margin-bottom: 20px;
+  font-size: 20px;
+  font-weight: 600;
+  line-height: 28px;
+  color: var(--color-white);
+}
+
+.footer-link {
+  font-size: 14px;
+  line-height: 20px;
+  color: var(--color-silver);
+  text-decoration: none;
+  transition: color 180ms ease;
+}
+
+.footer-link:hover {
+  color: var(--color-primary);
+}
+
+.newsletter-input {
+  height: 40px;
+  padding-right: 42px;
+  border: 1px solid transparent;
+  border-radius: 8px;
+  background-color: var(--color-footer-input-bg);
+  color: var(--color-white);
+  font-size: 14px;
+}
+
+.newsletter-input::placeholder {
+  color: #d9dbe1;
+}
+
+.newsletter-input:focus {
+  border-color: var(--color-primary);
+  background-color: rgba(255, 255, 255, 0.25);
+  color: var(--color-white);
+  box-shadow: none;
+}
+
+.newsletter-submit {
+  position: absolute;
+  right: 6px;
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  width: 30px;
+  height: 30px;
+  border: 0;
+  border-radius: 6px;
+  background: transparent;
+  color: var(--color-white);
+}
+
+.newsletter-submit:hover {
+  color: var(--color-primary);
+}
+
+.modal-badge {
+  display: inline-block;
+  padding: 4px 10px;
+  border-radius: 999px;
+  background-color: var(--color-tint-5);
+  color: var(--color-shade-2);
+  font-size: 12px;
+  font-weight: 600;
+}
+
+/* ==========================================================================
+   Responsive Adjustments
+   ========================================================================== */
+@media (max-width: 1199.98px) {
+  .hero-title,
+  .cta-title {
+    font-size: 50px;
+    line-height: 60px;
+  }
+}
+
+@media (max-width: 991.98px) {
+  .hero-section {
+    padding-top: 48px;
+  }
+
+  .hero-slide-row {
+    min-height: 740px;
+    align-content: center;
+  }
+
+  .carousel-indicators.hero-indicators {
+    margin-top: 28px;
+  }
+}
+
+@media (max-width: 575.98px) {
+  .hero-title,
+  .cta-title {
+    font-size: 36px;
+    line-height: 44px;
+  }
+
+  .hero-slide-row {
+    min-height: 700px;
+  }
+
+  .section-title {
+    font-size: 28px;
+    line-height: 36px;
+  }
+
+  .blog-section {
+    padding-bottom: 64px;
+  }
+
+  .blog-overlay-card {
+    width: calc(100% - 32px);
+    min-height: 156px;
+    margin-top: -72px;
+  }
+}
